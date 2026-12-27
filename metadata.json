@@ -1,0 +1,6 @@
+{
+  "name": "VisionSort AI",
+  "description": "Identify, compare, describe, and organize images into structured categories using server-side Gemini analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
